@@ -30,6 +30,8 @@ TABLES_DIR = RESULTS_DIR / "tables"
 # Raw data
 # =============================================================================
 BACI_VERSION = "V202601"
+# BACI trade values (v) are in thousands of current USD: multiply by this to get USD
+BACI_VALUE_TO_USD = 1_000
 BACI_ZIP = RAW_DATA_DIR / f"BACI_HS92_{BACI_VERSION}.zip"
 COUNTRY_CODES_FILE = RAW_DATA_DIR / f"country_codes_{BACI_VERSION}.csv"
 POPULATION_FILE = RAW_DATA_DIR / "world_bank_population.csv"

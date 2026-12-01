@@ -75,8 +75,8 @@ Countries with total exports below 1,000 (thousand USD) or population below 1 mi
 ## How to run
 
 ```bash
-git clone <repository-url>
-cd <repository-folder>
+git clone https://github.com/nicolalanzilao/thesis-economic-complexity.git
+cd thesis-economic-complexity
 pip install -r requirements.txt
 jupyter notebook notebook/comparative_analysis.ipynb
 ```
